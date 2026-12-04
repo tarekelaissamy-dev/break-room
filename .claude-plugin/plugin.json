@@ -1,0 +1,7 @@
+{
+  "name": "break-room",
+  "version": "0.1.0",
+  "description": "/break turns your session into a calm, animated lake scene with soft music and a break timer, different every time; /back returns to work",
+  "types": "./types/index.d.ts",
+  "license": "MIT"
+}
